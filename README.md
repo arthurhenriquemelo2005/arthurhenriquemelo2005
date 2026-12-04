@@ -4,7 +4,6 @@
 
 ---
 
-## 👨‍💻 Sobre Mim
 
 ## 👨‍💻 Sobre Mim
 
