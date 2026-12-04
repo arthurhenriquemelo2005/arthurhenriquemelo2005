@@ -6,7 +6,15 @@
 
 ## 👨‍💻 Sobre Mim
 
-Olá, sou Arthur Ribeiro, estudante de Desenvolvimento de Sistemas em Recife no SENAI e na Tascom Academy, com foco em engenharia de software e desenvolvimento backend voltado para a web. Minha rotina de estudos baseia-se na pesquisa teórica e no autodidatismo para construir uma base sólida em arquitetura de sistemas e modelagem de banco de dados. Atualmente, desenvolvo projetos utilizando *PHP* e *MySQL*, além de praticar com *Node.js*.
+## 👨‍💻 Sobre Mim
+
+Olá! Sou Arthur Ribeiro, estudante de Desenvolvimento de Sistemas no SENAI Pernambuco e na Tascom Academy, com foco em desenvolvimento backend e engenharia de software.
+
+Atualmente, estou aprofundando meus conhecimentos em **PHP, MySQL e Programação Orientada a Objetos (POO)**, desenvolvendo projetos práticos que envolvem operações CRUD, integração com bancos de dados, autenticação e regras de negócio.
+
+Minha rotina de estudos combina pesquisa teórica, autodidatismo e prática, buscando compreender não apenas como implementar funcionalidades, mas também os fundamentos por trás da arquitetura de sistemas, modelagem de dados, lógica de programação e boas práticas de desenvolvimento.
+
+Tenho interesse em evoluir continuamente como desenvolvedor backend, construindo uma base técnica sólida e me preparando para oportunidades profissionais na área de desenvolvimento de software.
 
 ---
 
